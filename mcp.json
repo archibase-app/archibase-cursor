@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "archibase": {
+      "url": "https://app.archibase.app/api/mcp"
+    }
+  }
+}

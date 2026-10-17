@@ -1,0 +1,6 @@
+---
+description: Use the Archibase MCP for questions about the user's schemas, models, lineage, or migrations.
+alwaysApply: true
+---
+
+When the user asks about Archibase models, schemas, tables, columns, mappings, or lineage, use the archibase MCP tools. Read only. Take model and object ids from tool results.

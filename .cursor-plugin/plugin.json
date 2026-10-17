@@ -1,0 +1,12 @@
+{
+  "name": "archibase",
+  "version": "0.1.0",
+  "description": "Read Archibase schemas, lineage, and migrations from Cursor. Sign in with Archibase Connect.",
+  "author": {
+    "name": "Archibase"
+  },
+  "homepage": "https://app.archibase.app",
+  "license": "MIT",
+  "keywords": ["archibase", "schema", "database", "lineage", "migration", "mcp"],
+  "logo": "assets/logo.png"
+}
